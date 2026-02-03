@@ -1,10 +1,103 @@
 .App {
   text-align: center;
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;      /* fill screen */
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.yes {
+  background: #ff5a8a;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.yes:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(255, 90, 138, 0.4);
+}
+
+.success {
+  font-size: 42px;
+  color: #ff3f7f;
+}
+.confetti {
+  position: fixed;
+  top: -10px;
+  left: calc(100% * var(--i));
+  width: 10px;
+  height: 10px;
+  background: pink;
+  animation: fall 3s linear infinite;
+}
+
+.confetti:nth-child(odd) {
+  background: #ff5a8a;
+}
+
+.confetti:nth-child(even) {
+  background: #ffd1dc;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.no {
+  background: #f2f2f2;
+  color: #555;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.no:hover {
+  transform: scale(0.95);
 }
 
 .App-logo {
   height: 40vmin;
   pointer-events: none;
+  margin-top: 60px;
+}
+
+.box {
+  margin-top: 30px;
+}
+
+.valentine {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  text-align: center;
+}
+
+.val{
+  width: 100vw;
+  height: 100vh;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -35,4 +128,12 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.no-text {
+  margin: 12px 0;
+  font-size: 18px;
+  color: #ff5a8a;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
 }
